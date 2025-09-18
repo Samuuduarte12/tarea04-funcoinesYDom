@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea 04 - Funciones y DOM</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <main>
+        <section>
+            <h1>Ingrese sus datos</h1>
+            <form id="formulario">
+                <div>
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div>
+                    <label for="edad">Edad</label>
+                    <input type="number" id="edad" name="edad" required>
+                </div>
+
+                <div>
+                    <label for="contraseña">Contraseña</label>
+                    <input type="password" id="contraseña" name="contraseña" required>
+                </div>
+
+                <div>
+                    <label for="fecha">Fecha de nacimiento</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+
+                <div>
+                    <label for="genero">Genero</label>
+                    <select name="genero" id="genero" required>
+                        <option value="">Seleccione..</option>
+                        <option value="masculino">Masculino</option>
+                        <option value="femenino">Femenino</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+
+                <div class="div-color">
+                    <label for="color">Color Favorito</label>
+                    <input type="color" id="color" name="color" required>
+                </div>
+
+                <div class="div-terminos">
+                    <label for="terminos">Aceptar terminos</label>
+                    <input type="checkbox" name="terminos" id="terminos" required>
+                </div>
+
+                <div class="div-botones">
+                    <button id="btnImprimir" type="button">Imprimir</button>
+                    <button type="reset">Borrar</button>
+                    <button type="submit">Enviar</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,113 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;    
+}
+
+body{
+    background-color: #cce0eb;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px;    
+}
+
+section {
+    background: white;
+    padding: 40px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    width: 60%;
+    border-radius: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+form {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;     
+}
+
+div {
+    display: flex;
+    flex-direction: column;        
+    gap: 10px;    
+    width: 49%;   
+    margin: 5px 0;
+}
+
+.div-color{
+    width: 100%;
+}
+
+.div-terminos{
+    width: 100%;    
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.div-botones{
+    flex-direction: row;
+    width: 100%;    
+}
+
+label {        
+    font-weight: bold;
+    color: #444;
+}
+
+input, select {
+  padding: 8px;  
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    width: 50%;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+}
+
+
+button:nth-child(1) {
+    background-color: #2196f3;    
+}
+
+button:nth-child(1):hover{
+    background-color: #125890;
+}
+
+button:nth-child(2) {
+    background-color: #f44336;    
+}
+
+button:nth-child(2):hover{
+    background-color: #a22f27;
+}
+
+button:nth-child(3) {
+    background-color: #4caf50;        
+}
+
+button:nth-child(3):hover{
+    background-color: #2d7030;
+}
+
+@media print {
+  body {
+    -webkit-print-color-adjust: exact;
+  }
+}
